@@ -2,7 +2,7 @@
 
 A genetic algorithm written from scratch in Python and tested on three standard TSPLIB problems. The main question is which settings and operators work best, so the code runs a planned experiment of 305 runs and does not rely on one lucky result.
 
-Course project, Heuristic Methods in Problem Solving, Pamukkale University, Spring 2026.
+A project by Elifnur Kaya.
 
 ## Results
 
