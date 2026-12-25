@@ -1,0 +1,7 @@
+selection_label,Best,Worst,Mean,Std,Best_Gap_Percent,Mean_Gap_Percent,Avg_Runtime
+roulette,7821,8240,8054.8,166.13,3.7,6.8,11.59
+tournament_3,7739,8399,8090.6,239.99,2.61,7.27,7.17
+tournament_5,7840,8693,8200.4,325.2,3.95,8.73,8.09
+tournament_2,7878,8904,8256.8,392.5,4.46,9.48,9.27
+tournament_10,8219,8786,8374.6,236.33,8.98,11.04,4.96
+tournament_7,8439,8841,8577.0,176.03,11.89,13.72,5.81

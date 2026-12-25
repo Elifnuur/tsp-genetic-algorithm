@@ -1,0 +1,4 @@
+dataset,optimal,Best,Worst,Mean,Std,Best_Gap_Percent,Mean_Gap_Percent,Avg_Runtime
+berlin52,7542,7547,8068,7785.2,249.59,0.07,3.22,5.33
+kroA100,21282,22539,23398,22872.8,341.3,5.91,7.47,6.41
+pcb442,50778,64062,71610,66443.6,3288.01,26.16,30.85,10.79
